@@ -16,12 +16,12 @@
             "role": "lead"
         }
     ],
-    "time": "2026-07-01",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^7 || ^8",
-        "horde/argv": "^3 || dev-FRAMEWORK_6_0",
-        "horde/cli": "^3 || dev-FRAMEWORK_6_0"
+        "horde/argv": "^3",
+        "horde/cli": "^3"
     },
     "require-dev": {},
     "suggest": {},
@@ -40,7 +40,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "2.x-dev"
+            "dev-FRAMEWORK_6_1": "2.x-dev"
         }
     }
 }
